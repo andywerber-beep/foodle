@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* MENUB 1.0.0 Stable Root Variables */
+:root {
+  --background: #f9fbf9; 
+  --foreground: #2d2d2d;
+  --mint-primary: #7eb3a3;
+}
+
+/* Base font set to numeric/sans for legibility across the app */
+html, body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-numeric), sans-serif;
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+  padding: 0;
+}
+
+/* Headings use the brand font */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-gochi), cursive;
+}
+
+/* Utility for non-heading branding elements (like the boot logo) */
+.font-brand {
+  font-family: var(--font-gochi), cursive;
+}
+
+/* Force all interactive elements to use the clear numeric/sans font.
+   The 16px size is the 'Professional Standard' to stop iPad zooming/flickering.
+*/
+input, 
+button, 
+textarea, 
+select {
+  font-family: var(--font-numeric), sans-serif;
+  font-size: 16px; 
+  color: inherit;
+}
+
+input::placeholder {
+  color: #cccccc;
+}
+
+/* Soft consistency for the MENUB look */
+button {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
